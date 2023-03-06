@@ -1,7 +1,0 @@
-* [Help & Troubleshooting](#General-Solutions)
-  * [General Solutions](#)
-  * [How do I use the configuration file?](#)
-* [Get started using the UnitedCallouts source code](#)
-  * [Requirements](#)
-  * [Adding the source code](#)
-* [How can I contribute?](#)
