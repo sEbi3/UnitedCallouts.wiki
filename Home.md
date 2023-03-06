@@ -6,9 +6,9 @@ In this wiki you'll also find some help on how to start using the UnitedCallouts
 <!-- TABLE OF CONTENTS -->
 ## Table of Contents
 
-* [Help & Troubleshooting](#General-Solutions)
-  * [General Solutions](#)
-  * [How do I use the configuration file?](#)
+* [Help & Troubleshooting](https://github.com/sEbi3/UnitedCallouts/wiki/Help-&-Troubleshooting)
+  * [General Solutions](https://github.com/sEbi3/UnitedCallouts/wiki/Help-&-Troubleshooting#general-solutions)
+  * [How do I use the configuration file?](https://github.com/sEbi3/UnitedCallouts/wiki/Configuration)
 * [Get started using the UnitedCallouts source code](#)
   * [Requirements](#)
   * [Adding the source code](#)
