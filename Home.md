@@ -7,7 +7,7 @@ In this wiki you'll also find some help on how to start using the UnitedCallouts
 ## Table of Contents
 
 * [Help & Troubleshooting](#features-of-unitedcallouts)
-  * [General Solutions for known issues](#)
+  * [General Solutions](#)
   * [How do I use the configuration file?](#)
 * [Get started using the UnitedCallouts source code](#)
   * [Requirements](#)
