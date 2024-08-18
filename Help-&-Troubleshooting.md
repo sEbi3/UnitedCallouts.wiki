@@ -1,4 +1,4 @@
-## General Solutions
+# General Solutions
 
 You can find the <code>UnitedCallouts.ini</code> in <code>GTA5 main directory / plugins / LSPDFR / UnitedCallouts /</code>.
 
