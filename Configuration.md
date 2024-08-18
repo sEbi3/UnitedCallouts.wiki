@@ -1,4 +1,4 @@
-## How do I use the Configuration?
+# How do I use the Configuration?
 UnitedCallouts is using a configuration file, like most other mods, in order to load custom settings for the user.<br>
 The configuration file is getting loaded automatically after UnitedCallouts has been loaded in game by LSPDFR.
 
@@ -12,7 +12,7 @@ For more information about the various changeable items, please scroll down for 
 
 ```
 // UnitedCallouts by sEbi3.
-// Build: 1.5.8.0
+// Build: 1.5.8.1
 
 // If true, the Callout is enabled.
 // If false, the Callout is disabled.
