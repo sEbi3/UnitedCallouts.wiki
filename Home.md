@@ -1,7 +1,7 @@
-# Welcome to the UnitedCallouts wiki!
+# Welcome to the UnitedCallouts Wiki!
 
 This is the correct place to be if you need help with <a href="https://github.com/sEbi3/UnitedCallouts"><strong>UnitedCallouts</strong></a>.<br>
-In this wiki you'll also find some help on how to start using the UnitedCallouts source code from GitHub.
+
 
 <!-- TABLE OF CONTENTS -->
 ### Table of Contents
