@@ -1,14 +1,18 @@
 # General Solutions
+Here you can find general solutions for known problems that can be solved easily by going through the steps below.<br>
+If you have an issue, that is not listed below, ask for help in the comment section on the official download pages.
 
-You can find the <code>UnitedCallouts.ini</code> in <code>GTA5 main directory / plugins / LSPDFR / UnitedCallouts /</code>.
+> [!NOTE]
+> You can find the <code>UnitedCallouts.ini</code> in <code>GTA5 main directory / plugins / LSPDFR / UnitedCallouts /</code>.
 
+#
 * <b>I can't get inside a building while I am playing a callout.</b><br>
-If you can't get inside a building, you need to install <code>Open All Interiors</code> which is linked in the <code>UnitedCallouts.ini.</code><br>
-If you don't want to use it, set the callouts for Open All Interiors to <code>false</code>. <i>(These callouts are set to false by default.)</i><br>
+If you can't get inside a building, you need to install <code>Enable All Interiors</code> <i>(Or any other third-party plugin that allows you to enter interiors.)</i> which is linked in the <code>UnitedCallouts.ini.</code> or on the official download pages.<br>
+If you don't want to use it, set the callouts that uses interiors to <code>false</code> in the configuration. <i>(These callouts are set to false by default.)</i><br>
 
 * <b>I am using "Callout Manager" and I can't start a specific callout?</b><br>
 If you can't start a specific callout via the console or a third party plugin like Callout Manager, you'll have to check the <code>UnitedCallouts.ini.</code><br>
-These callouts might be set to <code>false</code> in the configuration file. All callouts appear in game regardless of whether they are set to true or false.<br> To get these callouts to work you have to set the callouts to <code>true</code><br>
+These callouts might be set to <code>false</code> in the configuration file. All callouts appear in game regardless of whether they are set to true or false.<br> To get these callouts to work you have to set the callouts to <code>true</code>.<br>
 
 * <b>Assembly UnitedCallouts.dll does not have the required Plugin attribute.</b><br>
 If you have this error in your log, you've installed UnitedCallouts in the wrong path. Make sure that UnitedCallouts is in <code>GTA 5 main directory / plugins / LSPDFR</code>.<br>
