@@ -1,22 +1,28 @@
-# How do I use the Configuration?
-UnitedCallouts is using a configuration file, like most other mods, in order to load custom settings for the user.<br>
+## How do I use the configuration file?
 
+UnitedCallouts is using a configuration file, like most other mods, in order to load custom settings for the user.<br>
+You can enable or disable callouts if you do not want certain callouts in the game.<br>
+
+If you want to disable a setting, set the parameter to "false". Set it to "true" if you want to have it enabled in game.<br>
+You may want to disable any callouts that you do not want to have in game or which causes trouble in game due to a bug within this version.<br>
+
+> [!NOTE]
 > The configuration file is getting loaded automatically after UnitedCallouts has been loaded in game by LSPDFR.
 
 ----
 
 ### This is how the latest configuration file looks like:
 The configuration file is split into 3 parts: <code>Callouts</code>, <code>Settings</code> and <code>Keys</code>.<br>
-With every new Update to UnitedCallouts, the configuration file can be changed or can contain new additions.<br>
+With every new update to UnitedCallouts, the configuration file can be changed or can contain new additions.<br>
 
-For more information about the various changeable items, please scroll down for a table.
+For more information about the various changeable parameters, please scroll down for a table.
 
 ```
 
 // This is a configuration file that allows you to adjust settings for UnitedCallouts. 
-// You can enable or disable callouts if you do not want certain callouts in the game. You can also adjust other settings as you wish.
+// You can enable or disable callouts if you do not want certain callouts in the game. 
 
-// If you want to disable a setting, set the parameter to ”false”. Set it to ”true” if you want to have it enabled in game.
+// If you want to disable a setting, set the parameter to "false". Set it to "true" if you want to have it enabled in game.
 // You may want to disable any callouts that you do not want to have in game or which causes trouble in game due to a bug within this version. 
 
 [Callouts]
@@ -46,9 +52,10 @@ HostageSituationReported = true
 JewelleryRobbery = true
 SuspiciousATMActivity = true
 
-// These are callouts which are currently only working with a third-party plugin called ”Enable All Interiors”, as they use interiors for the scenarios.
+// These are callouts which are currently only working with a third-party plugin called "Enable All Interiors", as they use interiors for the scenarios.
 // You can download this mod here: https://www.gta5-mods.com/scripts/enable-all-interiors-wip
-// Since these callouts require a third-party plugin, they are set to “false” by default and are not enabled in the game.
+// Note: You can also use any other third-party plugin that will allow the Player to enter interiors.
+// Since these callouts require a third-party plugin, they are set to "false" by default and are not enabled in game.
 
 RobberyHL = false
 IllegalPoliceCarTrade = false
@@ -57,19 +64,20 @@ MurderInvestigation = false
 
 [Settings]
 
-// Activate this option to have AI units responding to certain callouts with the Player. This option is set to ”true” by default.
+// Activate this option to have AI units responding to certain callouts with the Player. This option is set to "true" by default.
 // The backup type is different for each callout. This means you wont have a local unit responding to a heavily-armed terrorist attack.
+// If you don't have a powerful PC, set this option to "false".
 
 ActivateAIBackup = true
 
-// This option allows you to remove the help messages used in some callouts and on startup. 
-// Dialogues are not part of the help messages and will not be effected by setting this option to ”false”.
+// This option allows you to remove help messages used in some callouts and on start-up. 
+// Dialogues are not part of the help messages and will not be effected by setting this option to false.
 
 HelpMessages = true
 
 [Keys]
 
-// You can change every key used in this plugin to your liking.
+// You can change all the keys used in this plugin to your liking, so there are no conflicts with other mods.
 // Here is a list of valid keys you can use: https://msdn.microsoft.com/en-us/library/system.windows.forms.keys(v=vs.110).aspx
 
 // With pressing this key, while you are in a callout, you can force the callout to end. Keep in mind, this only works for callouts which are part of this plugin.
@@ -82,8 +90,8 @@ Dialog = Y
 ----
 
 <b>Callouts Section:</b><br>
-Every callout listed in the <code>Callouts Section</code> has the same values.<br>
-By default, every callout is set to <code>true</code> except for the callouts which need <code>Open All Interiors</code>.</p>
+Every callout listed in the <code>Callouts</code> section has the same values.<br>
+By default, every callout is set to <code>true</code>, except for the callouts which need a third-party plugin to enter interiors.</p>
 
 
 | Callout Name | Type | Default Value |
