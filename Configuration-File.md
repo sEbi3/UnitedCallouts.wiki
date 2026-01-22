@@ -11,7 +11,7 @@ You may want to disable any callouts that you do not want to have in game or whi
 
 ----
 
-### This is how the latest configuration file looks like:
+## This is how the latest configuration file looks like:
 The configuration file is split into 3 parts: <code>Callouts</code>, <code>Settings</code> and <code>Keys</code>.<br>
 With every new update to UnitedCallouts, the configuration file can be changed or can contain new additions.<br>
 
@@ -89,7 +89,7 @@ Dialog = Y
 
 ----
 
-<b>Callouts Section:</b><br>
+### Callouts Section
 Every callout listed in the <code>Callouts</code> section has the same values.<br>
 By default, every callout is set to <code>true</code>, except for the callouts which need a third-party plugin to enter interiors.</p>
 
@@ -100,7 +100,7 @@ By default, every callout is set to <code>true</code>, except for the callouts w
 
 ----
 
-<b>Settings Section:</b><br>
+### Settings Section
 UnitedCallouts has currently two settings that the user can customize.<br>
 In the future the users can expect new settings to come.<br>
 
@@ -120,7 +120,7 @@ However, this option wont effect the subtitles used for dialogues in some callou
 
 ----
 
-<b>Keys Section:</b><br>
+### Keys Section
 You can change every key used in some callouts.<br>
 A list of valid keys you can use can be found here: [System.Windows.Forms Valid Keys](https://msdn.microsoft.com/en-us/library/system.windows.forms.keys(v=vs.110).aspx)
 
